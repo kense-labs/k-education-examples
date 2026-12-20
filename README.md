@@ -1,6 +1,6 @@
 # k-education-examples
 
-K1970 · 示例目录生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1970 · 示例目录生成 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 教学示例仓库目录生成器，要求每个必选示例均成功编译且至少含一个可运行示例，发现编译失败必选示例立即阻断。
 
@@ -11,7 +11,7 @@ K1970 · 示例目录生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import education_examples;`：
 
 ```sh
-k add kense-labs/k-education-examples --version "^0.1.0"
+k add kense-labs/k-education-examples --version "^0.1.1"
 k lock
 k audit
 ```
