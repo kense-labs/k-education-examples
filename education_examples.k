@@ -1,7 +1,7 @@
 namespace education_examples;
 
 import std;
-import .internal.core;
+import .internal.education_examples_core;
 
 struct ExampleCatalog {
     ok:             bool = false,
@@ -25,5 +25,5 @@ fn index_examples(compiled: const bool[:], required: const bool[:], n: i64) -> E
             return ExampleCatalog { ok: false, rc: 2, runnable_count: 0, total_count: n };
         }
     }
-    return ExampleCatalog { ok: true, rc: 0, runnable_count: core::count_true(compiled, n), total_count: n };
+    return ExampleCatalog { ok: true, rc: 0, runnable_count: education_examples_core::count_true(compiled, n), total_count: n };
 }
