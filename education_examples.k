@@ -10,13 +10,13 @@ struct ExampleCatalog {
     total_count:    i64  = 0,
 }
 
-fn examples_diagnostic(rc: i64) -> const u8[:] {
+inline fn examples_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_examples_directory"; }
     return "required_example_failed_to_compile";
 }
 
-fn index_examples(compiled: const bool[:], required: const bool[:], n: i64) -> ExampleCatalog {
+inline fn index_examples(compiled: const bool[:], required: const bool[:], n: i64) -> ExampleCatalog {
     if n <= 0 || n > compiled.len || n > required.len {
         return ExampleCatalog { ok: false, rc: 1, .. };
     }
